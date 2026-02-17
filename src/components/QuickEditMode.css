@@ -1,0 +1,131 @@
+.quick-edit-mode {
+  min-height: 100vh;
+  background: #f3f4f6;
+  padding: 20px;
+}
+
+.btn-back {
+  padding: 10px 20px;
+  background: #6b7280;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.btn-back:hover {
+  background: #4b5563;
+}
+
+.quick-edit-grid {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 30px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.form-panel {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.form-panel h2 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: #1f2937;
+}
+
+.subtitle {
+  color: #6b7280;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  text-transform: capitalize;
+  color: #374151;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.btn-download {
+  width: 100%;
+  padding: 15px;
+  background: #10b981;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.btn-download:hover {
+  background: #059669;
+}
+
+.preview-panel {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.preview-panel h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.preview-canvas {
+  max-width: 100%;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 1024px) {
+  .quick-edit-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-panel {
+    order: 2;
+  }
+  
+  .preview-panel {
+    order: 1;
+  }
+}

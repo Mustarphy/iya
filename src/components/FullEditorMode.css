@@ -1,0 +1,154 @@
+.full-editor-mode {
+  min-height: 100vh;
+  background: #1f2937;
+  padding: 20px;
+}
+
+.editor-header {
+  background: #374151;
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+}
+
+.editor-header h2 {
+  color: #fff;
+  margin: 0;
+}
+
+.btn-download-editor {
+  padding: 12px 24px;
+  background: #10b981;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.btn-download-editor:hover {
+  background: #059669;
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.tools-panel {
+  background: #374151;
+  padding: 20px;
+  border-radius: 12px;
+  height: fit-content;
+}
+
+.tools-panel h3 {
+  color: #fff;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.tool-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.btn-add-text {
+  background: #3b82f6;
+}
+
+.btn-add-text:hover {
+  background: #2563eb;
+}
+
+.btn-add-logo {
+  background: #8b5cf6;
+}
+
+.btn-add-logo:hover {
+  background: #7c3aed;
+}
+
+.btn-delete {
+  background: #ef4444;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+}
+
+.tips {
+  margin-top: 30px;
+  color: #d1d5db;
+  font-size: 14px;
+}
+
+.tips p {
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.tips ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.tips li {
+  margin-bottom: 5px;
+}
+
+.canvas-panel {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.canvas-panel canvas {
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 1024px) {
+  .editor-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tools-panel {
+    order: 2;
+  }
+  
+  .canvas-panel {
+    order: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .editor-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .editor-header button,
+  .editor-header h2 {
+    width: 100%;
+    text-align: center;
+  }
+}
